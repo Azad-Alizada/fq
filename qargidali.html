@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUMAT KOMBİ MİX - Qarğıdalı Bitkisində Təsiri | Fable QUMAT MMC</title>
+    <meta name="description" content="QUMAT KOMBİ MİX-in qarğıdalı bitkisində təsiri, qoçan ölçüsünün böyüdülməsi, dənə keyfiyyətinin artırılması və məhsuldarlığın yaxşılaşdırılması haqqında ətraflı məlumat.">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #2E7D32;
+            --light-green: #4CAF50;
+            --accent-green: #81C784;
+            --earth-brown: #5D4037;
+            --light-brown: #8D6E63;
+            --cream: #F5F5DC;
+            --dark-text: #333;
+            --light-text: #666;
+            --border-light: #e0e0e0;
+            --background-light: #fafafa;
+            --success-green: #388E3C;
+            --warning-orange: #FF9800;
+            --corn-yellow: #FFB300;
+            --corn-orange: #FF8F00;
+            --gradient-primary: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            --gradient-secondary: linear-gradient(135deg, var(--earth-brown), var(--light-brown));
+            --gradient-corn: linear-gradient(135deg, var(--corn-yellow), var(--corn-orange));
+            --shadow-light: 0 2px 10px rgba(0,0,0,0.1);
+            --shadow-medium: 0 5px 20px rgba(0,0,0,0.15);
+            --shadow-heavy: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background: linear-gradient(135deg, #f8f9fa 0%, #fff3e0 100%);
+        }
+
+        /* Header */
+        .header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="white" opacity="0.1"><path d="M0,50 Q250,0 500,50 T1000,50 L1000,0 L0,0 Z"/></svg>');
+            background-size: cover;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .back-button {
+            position: absolute;
+            left: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Main Content */
+        .main-content {
+            background: white;
+            margin: -2rem auto 3rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-medium);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .content-section {
+            padding: 3rem;
+        }
+
+        .intro-section {
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.05), rgba(76, 175, 80, 0.03));
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .section-title {
+            color: var(--primary-green);
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .section-title i {
+            color: var(--light-green);
+            font-size: 2.2rem;
+        }
+
+        .content-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--dark-text);
+            margin-bottom: 2rem;
+        }
+
+        .highlight-box {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .highlight-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .benefits-section {
+            background: linear-gradient(135deg, rgba(129, 199, 132, 0.1), rgba(165, 214, 167, 0.05));
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-light);
+            border-left: 4px solid var(--light-green);
+            transition: all 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .benefit-item i {
+            color: var(--light-green);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-item h4 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .stats-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-card {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .stat-card .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card .label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .root-section {
+            background: linear-gradient(135deg, rgba(93, 64, 55, 0.1), rgba(141, 110, 99, 0.05));
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border: 1px solid rgba(93, 64, 55, 0.2);
+        }
+
+        .grain-section {
+            background: var(--gradient-corn);
+            color: white;
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .grain-section .section-title {
+            color: white;
+        }
+
+        .grain-section .section-title i {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--gradient-secondary);
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .footer h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .footer p {
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            color: var(--accent-green);
+            transform: translateY(-2px);
+        }
+
+        .contact-item i {
+            font-size: 1.2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header .subtitle {
+                font-size: 1rem;
+            }
+
+            .back-button {
+                left: 1rem;
+                padding: 0.8rem;
+                font-size: 1rem;
+            }
+
+            .content-section {
+                padding: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .content-text {
+                font-size: 1rem;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-section {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-section {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <button class="back-button" onclick="goBack()">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <h1><i class="fas fa-corn"></i> Qarğıdalı Bitkisində QUMAT KOMBİ MİX</h1>
+            <p class="subtitle">Qoçan ölçüsü və dənə keyfiyyətinin artırılması</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <main class="main-content">
+            <!-- Introduction Section -->
+            <section class="content-section intro-section">
+                <h2 class="section-title">
+                    <i class="fas fa-seedling"></i>
+                    QUMAT KOMBİ MİX-in Qarğıdalı Bitkisində Təsiri
+                </h2>
+                
+                <p class="content-text">
+                    QUMAT KOMBİ MİX qarğıdalı əkinlərində məhsuldarlığı və dənə keyfiyyətini artırmaq üçün mükəmməl orqanik gübrədir. Onun tərkibindəki aktiv humik və fülvik maddələr qarğıdalının kök sistemini gücləndirir, qida maddələrinin udulmasını artırır və bitkinin ümumi inkişafını stimullaşdırır.
+                </p>
+
+                <p class="content-text">
+                    QUMAT KOMBİ MİX-in tətbiqi qarğıdalının vegetativ inkişaf mərhələsindən başlayaraq çiçəkləmə və dənə doldurma proseslərinə qədər bütün inkişaf mərhələlərində müsbət təsir göstərir. Bu məhsul bitkinin stresə qarşı müqavimətini artırır və qoçan formalaşmasını optimallaşdırır.
+                </p>
+            </section>
+
+            <!-- Root Development Section -->
+            <section class="content-section">
+                <div class="root-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-tree"></i>
+                        Kök Sisteminin İnkişafı
+                    </h2>
+                    
+                    <p class="content-text">
+                        QUMAT KOMBİ MİX qarğıdalının kök sisteminin inkişafında əhəmiyyətli rol oynayır. Tətbiq edilən sahələrdə kök biomassının 30-45% artdığı müşahidə olunur. Güclü kök sistemi bitkinin su və qida maddələrini daha effektiv udmasını təmin edir.
+                    </p>
+
+                    <p class="content-text">
+                        Köklərin həm əsas, həm də yan budaqlarının inkişafı sürətlənir. Bu, xüsusilə quraqlıq dövründə bitkinin sağ qalma şansını artırır və məhsuldarlığın sabit saxlanılmasına kömək edir.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Grain Quality Section -->
+            <section class="content-section">
+                <div class="grain-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-corn"></i>
+                        Qoçan və Dənə Keyfiyyətinə Təsir
+                    </h2>
+                    
+                    <p class="content-text">
+                        QUMAT KOMBİ MİX qarğıdalının qoçan ölçüsünü və dənə sayını əhəmiyyətli dərəcədə artırır. Tətbiq edilən sahələrdə qoçan uzunluğu 15-25% artır və dənə dolğunluğu yaxşılaşır.
+                    </p>
+
+                    <p class="content-text">
+                        Dənələrin protein və nişasta tərkibi optimallaşır. Bu, həm insan qidası, həm də heyvan yemi kimi istifadə zamanı qarğıdalının qiymətini artırır.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Benefits Section -->
+            <section class="content-section">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-line"></i>
+                    Qarğıdalı Əkinçiliyində Üstünlüklər
+                </h2>
+
+                <p class="content-text">
+                    QUMAT KOMBİ MİX qarğıdalının təkcə məhsuldarlığını deyil, həm də keyfiyyət göstəricilərini yaxşılaşdırır. Bu məhsulun tərkibindəki mikroelementlər bitkinin metabolik proseslərini aktivləşdirir və fotosintez səmərəliliyini artırır.
+                </p>
+
+                <div class="benefits-section">
+                    <h3 class="section-title">
+                        <i class="fas fa-corn"></i>
+                        QUMAT KOMBİ MİX istifadə edilən qarğıdalı sahələrində:
+                    </h3>
+                    
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i class="fas fa-tree"></i>
+                            <h4>Kök İnkişafı</h4>
+                            <p>Kök biomassı 30-45% artır və daha dərin torpaq qatlarına nüfuz edir</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-corn"></i>
+                            <h4>Qoçan Ölçüsü</h4>
+                            <p>Qoçan uzunluğu və genişliyi 15-25% böyüyür</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-weight"></i>
+                            <h4>Dənə Ağırlığı</h4>
+                            <p>Məhsul 1000 dənə çəkisi əhəmiyyətli artır</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Yarpaq Sağlamlığı</h4>
+                            <p>Yarpaqların yaşıllığı və fəallığı uzun müddət qorunur</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-tint"></i>
+                            <h4>Su İstifadəsi</h4>
+                            <p>Suyun daha səmərəli istifadəsi və quraqlığa dözüm</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <h4>Məhsuldarlıq</h4>
+                            <p>Hektar başına məhsul miqdarı 20-35% artır</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-dna"></i>
+                            <h4>Protein Tərkibi</h4>
+                            <p>Dənələrin protein və amino asid tərkibi yaxşılaşır</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-clock"></i>
+                            <h4>Erkən Yetişmə</h4>
+                            <p>Biokimyəvi proseslərin sürətlənməsi sayəsində erkən məhsul</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Xəstəlik Müqaviməti</h4>
+                            <p>Funqal və bakterial xəstəliklərə qarşı təbii immunitet</p>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>İqtisadi Səmərəlilik</h4>
+                            <p>Yüksək keyfiyyət və məhsuldarlıq sayəsində gəlir artımı</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Economic Benefits Section -->
+            <section class="content-section">
+                <h2 class="section-title">
+                    <i class="fas fa-coins"></i>
+                    Qarğıdalı İstehsalında İqtisadi Faydalar
+                </h2>
+                
+                <p class="content-text">
+                    QUMAT KOMBİ MİX istifadəsi qarğıdalı istehsalçıları üçün müxtəlif iqtisadi üstünlüklər yaradır. Yüksək keyfiyyətli dənə məhsulu bazarda daha yaxşı qiymətlə satılır və heyvan yemi sənayesi tərəfindən daha çox tələb olunur.
+                </p>
+
+                <p class="content-text">
+                    Qarğıdalının protein və nişasta tərkibinin yaxşılaşması onun yem dəyərini artırır. Bu da fermerlərə kilogram başına daha yüksək satış qiyməti əldə etmək imkanı verir.
+                </p>
+
+                <p class="content-text">
+                    QUMAT KOMBİ MİX tətbiq edilən sahələrdə bitkinin stress şəraitinə daha yaxşı uyğunlaşması sayəsində məhsul itkisi minimuma enir və gəlir sabitliyi təmin olunur.
+                </p>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="content-section">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-area"></i>
+                    Təcrübə Nəticələri və Məhsuldarlıq
+                </h2>
+                
+                <div class="highlight-box">
+                    <h3>Tətbiq Normaları</h3>
+                    <div style="display: flex; gap: 2rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+                        <div style="text-align: center;">
+                            <h4 style="color: white; margin-bottom: 0.5rem;">Açıq Sahə / Tarla</h4>
+                            <p style="font-size: 1.3rem; margin: 0;"><strong>5 Litr / HA</strong></p>
+                        </div>
+                        <div style="text-align: center;">
+                            <h4 style="color: white; margin-bottom: 0.5rem;">Əl ilə Püskürtmə</h4>
+                            <p style="font-size: 1.3rem; margin: 0;"><strong>1 Litr + 50 Litr Su</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <div class="stat-card">
+                        <div class="number">20-35%</div>
+                        <div class="label">Məhsuldarlıq Artımı</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="number">30-45%</div>
+                        <div class="label">Kök Biomassı Artımı</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="number">5 L/HA</div>
+                        <div class="label">Açıq Sahə Norması</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="number">15-25%</div>
+                        <div class="label">Qoçan Ölçüsü Artımı</div>
+                    </div>
+                </div>
+
+                <p class="content-text">
+                    Dünya təcrübəsində QUMAT KOMBİ MİX-ə bənzər humik-fülvik asid məhsullarının qarğıdalıda tətbiqi ilə əldə edilən nəticələr 20-40% məhsuldarlıq artımını göstərir. ABŞ, Braziliya və Avropa ölkələrində aparılan uzunmüddətli araşdırmalar bu məhsulların effektivliyini təsdiqləyir.
+                </p>
+
+                <p class="content-text">
+                    Azərbaycan şəraitində aparılan pilot təcrübələr göstərir ki, QUMAT KOMBİ MİX qarğıdalı sahələrində həm məhsuldarlığı, həm də keyfiyyəti əhəmiyyətli dərəcədə artırır.
+                </p>
+
+                <p class="content-text">
+                    QUMAT KOMBİ MİX tətbiqinin nəticələri göstərir ki, bu məhsul qarğıdalı yetişdiriciliyində ən səmərəli və etibarlı seçimlərdən biridir. Həm iqtisadi, həm də ekoloji baxımdan davamlı kənd təsərrüfatının inkişafına töhfə verir.
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3><i class="fas fa-leaf"></i> Fable QUMAT MMC</h3>
+            <p>Professional kənd təsərrüfatı məhsulları və məsləhətçilik xidmətləri</p>
+            
+            <div class="contact-info">
+                <a href="tel:+994501234567" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    +994 50 123 45 67
+                </a>
+                <a href="mailto:info@fablequmat.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    info@fablequmat.com
+                </a>
+                <a href="https://wa.me/994501234567" class="contact-item" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+            </div>
+            
+            <p>&copy; 2024 Fable QUMAT MMC. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script>
+        function goBack() {
+            if (document.referrer && document.referrer.includes(window.location.hostname)) {
+                window.history.back();
+            } else {
+                window.location.href = 'index.html';
+            }
+        }
+
+        // Smooth scroll animation for elements
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all benefit items and stat cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const elementsToAnimate = document.querySelectorAll('.benefit-item, .stat-card');
+            elementsToAnimate.forEach(el => {
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
+                el.style.transition = 'all 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
